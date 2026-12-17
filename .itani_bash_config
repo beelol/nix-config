@@ -33,25 +33,25 @@ fi
 
 # Runs a bash script to allow git
 
-source "$HOME/bash-config-macos/bash-scripts/list_containing_name.sh"
+source "$HOME/nix-config/bash-scripts/list_containing_name.sh"
 
-source "$HOME/bash-config-macos/bash-scripts/list_starting_with_name.sh"
+source "$HOME/nix-config/bash-scripts/list_starting_with_name.sh"
 
-source "$HOME/bash-config-macos/bash-scripts/git_ignore.sh"
+source "$HOME/nix-config/bash-scripts/git_ignore.sh"
 
 # allows for cloning by typing ghc {reponame}
 
-source "$HOME/bash-config-macos/bash-scripts/github_cloner.sh"
+source "$HOME/nix-config/bash-scripts/github_cloner.sh"
 
-source "$HOME/bash-config-macos/bash-scripts/github_cloner2.sh"
+source "$HOME/nix-config/bash-scripts/github_cloner2.sh"
 
-source "$HOME/bash-config-macos/bash-scripts/create-go-project.zsh"
+source "$HOME/nix-config/bash-scripts/create-go-project.zsh"
 
-source "$HOME/bash-config-macos/bash-scripts/fileize-ai-output.sh"
+source "$HOME/nix-config/bash-scripts/fileize-ai-output.sh"
 
-source "$HOME/bash-config-macos/bash-scripts/cdm.sh"
+source "$HOME/nix-config/bash-scripts/cdm.sh"
 
-source "$HOME/bash-config-macos/bash-scripts/brdiff.sh"
+source "$HOME/nix-config/bash-scripts/brdiff.sh"
 
 # Various self-explanatory aliases
 
@@ -65,7 +65,7 @@ alias edit='v'
 
 # Bash Profile Stuff
 
-alias eibc='edit ~/bash-config-macos'
+alias eibc='edit ~/nix-config'
 
 alias bp='edit ~/.bash_profile'
 alias rbp='source ~/.bash_profile'
@@ -228,13 +228,13 @@ alias greshm="git reset --hard origin/master"
 alias gresh="git reset --hard HEAD"
 alias gress="git reset --soft HEAD^1"
 
-alias eic="edit $HOME/bash-config-macos/.itani_bash_config"
+alias eic="edit $HOME/nix-config/.itani_bash_config"
 
 alias gdb="git diff master..."
 
 alias p="pnpm"
 
-alias ibc='edit ~/bash-config-macos/.itani_bash_config'
+alias ibc='edit ~/nix-config/.itani_bash_config'
 
 alias pd='pnpm dev'
 alias yd='yarn dev'
@@ -244,8 +244,8 @@ alias bmngo="brew services start mongodb-community@7.0"
 alias bmngstp="brew services stop mongodb-community@7.0"
 
 # Zsh-only: CLI tweaks (completion for aliases, etc.) � sourced from cli-config/
-if [ -n "$ZSH_VERSION" ] && [ -d "$HOME/bash-config-macos/cli-config" ]; then
-  for f in "$HOME/bash-config-macos/cli-config"/*.zsh; do
+if [ -n "$ZSH_VERSION" ] && [ -d "$HOME/nix-config/cli-config" ]; then
+  for f in "$HOME/nix-config/cli-config"/*.zsh; do
     [ -f "$f" ] && source "$f"
   done
 fi
